@@ -19,3 +19,6 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 5. [SIMD in JavaScript (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/SIMD_types)
 6. [Memory Management (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
 7. [Concurrency Model (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)
+
+## PHP References
+1. [PHP The Right Way](http://www.phptherightway.com/)
