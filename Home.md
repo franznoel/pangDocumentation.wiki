@@ -25,6 +25,7 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 
 ## Python Methodologies and Best Practices
 1. [Python Best Practices](https://python.g-node.org/python-summerschool-2011/_media/materials/best_practices/haenel-best-practices-2011-09-standrews.pdf)
+2. [Design Patterns in Python](http://legacy.python.org/workshops/1997-10/proceedings/savikko.html)
 
 ## Java Patterns
 1. [Java Design Patterns](http://www.tutorialspoint.com/design_pattern/index.htm)
