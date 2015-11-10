@@ -1,5 +1,3 @@
-# JavaScript Methodologies
-
 ## Encapsulation
 ```
 var person = {
