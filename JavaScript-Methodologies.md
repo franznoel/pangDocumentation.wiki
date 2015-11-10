@@ -79,7 +79,29 @@ var counter = (function() {
 ```
 
 ### Creating Closures in Loops
-Try to find out why you need to call `showHelp(help)` inside a returned function.
+#### Wrong Way
+```
+function showHelp(help) {
+  document.getElementById('help').innerHTML = help;
+}
+
+function setupHelp() {
+  var helpText = [
+      {'id': 'email', 'help': 'Your e-mail address'},
+      {'id': 'name', 'help': 'Your full name'},
+      {'id': 'age', 'help': 'Your age (you must be over 16)'}
+    ];
+
+  for (var i = 0; i < helpText.length; i++) {
+    var item = helpText[i];
+    document.getElementById(item.id).onfocus = function() {
+      showHelp(item.help);
+    }
+  }
+}
+setupHelp();
+```
+#### Correct Way
 ```
 function showHelp(help) {
   document.getElementById('help').innerHTML = help;
@@ -103,6 +125,67 @@ function setupHelp() {
     document.getElementById(item.id).onfocus = makeHelpCallback(item.help);
   }
 }
-
 setupHelp();
 ```
+
+### Performance Considerations
+#### Wrong Way
+```
+function MyObject(name, message) {
+  this.name = name.toString();
+  this.message = message.toString();
+  this.getName = function() {
+    return this.name;
+  };
+
+  this.getMessage = function() {
+    return this.message;
+  };
+}
+```
+#### Good
+```
+function MyObject(name, message) {
+  this.name = name.toString();
+  this.message = message.toString();
+}
+MyObject.prototype = {
+  getName: function() {
+    return this.name;
+  },
+  getMessage: function() {
+    return this.message;
+  }
+};
+```
+#### Better
+```
+function MyObject(name, message) {
+  this.name = name.toString();
+  this.message = message.toString();
+}
+MyObject.prototype.getName = function() {
+  return this.name;
+};
+MyObject.prototype.getMessage = function() {
+  return this.message;
+};
+```
+#### Best
+```
+function MyObject(name, message) {
+    this.name = name.toString();
+    this.message = message.toString();
+}
+(function() {
+    this.getName = function() {
+        return this.name;
+    };
+    this.getMessage = function() {
+        return this.message;
+    };
+}).call(MyObject.prototype);
+```
+
+
+
