@@ -1,6 +1,6 @@
 # pangDocumentation
 
-PangDocumentation is a Wiki and list of program and library documentation referenced when creating a project.
+PangDocumentation is a Wiki and list of program and library documentation referenced when creating a project. From Intermediate topics to Advance.
 
 ## Grunt
 1. [Compiling Javascript Packages using Grunt](Compiling-JavaScript-Packages-Using-Grunt/)
