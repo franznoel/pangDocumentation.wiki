@@ -1,5 +1,3 @@
-# Networking Notes
-
 ## TCP and UDP ports:
 
 **TCP** checks for errors, and makes sure that the complete set of packets are sent successfully to the server. TCP ports can be used for web pages because the web page matters whether the complete information has been delivered.
