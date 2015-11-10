@@ -22,3 +22,6 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 
 ## PHP Methodologies and Other References
 1. [PHP The Right Way](http://www.phptherightway.com/)
+
+## Python Methodologies and Best Practices
+1. [Python Best Practices](https://python.g-node.org/python-summerschool-2011/_media/materials/best_practices/haenel-best-practices-2011-09-standrews.pdf)
