@@ -30,7 +30,7 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 1. [Java Design Patterns](http://www.tutorialspoint.com/design_pattern/index.htm)
 
 ## SQL
-1. [SQL - and don't you forget about this](http://www.w3schools.com/sql/)
+1. [Using SQL commands - don't forget!](http://www.w3schools.com/sql/)
 
 ## noSQL
 1. Google Cloud Datastore
