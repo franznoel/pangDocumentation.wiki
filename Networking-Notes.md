@@ -14,10 +14,12 @@
 **dig <domain>** shows the DNS setting of the target domain such as A record, cname, MX record. 
 **nslookup <domain>** shows the IP address and the A record setting of the target domain
 **hostname** identifies the host where your computer is connected.
+**tcpdump** a command that allows you to see working packets in the terminal
  
 ## Software for Networking
 
-**Wireshark** can be used as a packet sniffer. To use it, try to connect your computer to the Internet with an ethernet cable. Then, wirelessly share your computer. Whoever will connect to your SSID (setup from your computer), their packets will pass through your computer. You must program Wireshark to see these packets moving. You may see the ip address packets are coming from and going to.
+**Wireshark** can be used as a packet sniffer when used with **tcpdump**. To use it, try to connect your computer to the Internet with an ethernet cable. Then, wirelessly share your computer. Whoever will connect to your SSID (setup from your computer), their packets will pass through your computer. You must program Wireshark to see these packets moving. You may see the ip address packets are coming from and going to.
+
 
 ## SSH 
 The **SSH server** allows you to connect SFTP to the server.
