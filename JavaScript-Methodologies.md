@@ -45,7 +45,7 @@ var myFunc = makeFunc();
 myFunc();
 ```
 
-### Practical closures
+## Practical closures
 ```
 function makeSizer(size) {
   return function() {
@@ -57,7 +57,7 @@ var size12 = makeSizer(12);
 var size14 = makeSizer(14);
 var size16 = makeSizer(16);
 ```
-### Emulating Private Methods With Closure
+## Emulating Private Methods With Closure
 ```
 var counter = (function() {
   var privateCounter = 0;
@@ -78,8 +78,8 @@ var counter = (function() {
 })();
 ```
 
-### Creating Closures in Loops
-#### Wrong Way
+## Creating Closures in Loops
+### Wrong Way
 ```
 function showHelp(help) {
   document.getElementById('help').innerHTML = help;
@@ -101,7 +101,7 @@ function setupHelp() {
 }
 setupHelp();
 ```
-#### Correct Way
+### Correct Way
 ```
 function showHelp(help) {
   document.getElementById('help').innerHTML = help;
@@ -128,8 +128,8 @@ function setupHelp() {
 setupHelp();
 ```
 
-### Performance Considerations
-#### Wrong Way
+## Performance Considerations
+### Wrong Way
 ```
 function MyObject(name, message) {
   this.name = name.toString();
@@ -143,7 +143,7 @@ function MyObject(name, message) {
   };
 }
 ```
-#### Good
+### Good
 ```
 function MyObject(name, message) {
   this.name = name.toString();
@@ -158,7 +158,7 @@ MyObject.prototype = {
   }
 };
 ```
-#### Better
+### Better
 ```
 function MyObject(name, message) {
   this.name = name.toString();
@@ -171,7 +171,7 @@ MyObject.prototype.getMessage = function() {
   return this.message;
 };
 ```
-#### Best
+### Best
 ```
 function MyObject(name, message) {
     this.name = name.toString();
