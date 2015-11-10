@@ -28,3 +28,14 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 
 ## Java Patterns
 1. [Java Design Patterns](http://www.tutorialspoint.com/design_pattern/index.htm)
+
+## SQL
+1. [SQL - and don't you forget about this](http://www.w3schools.com/sql/)
+
+## noSQL
+1. Google Cloud Datastore
+  * [Python](https://cloud.google.com/datastore/docs/getstarted/start_python/)
+  * [Java](https://cloud.google.com/datastore/docs/getstarted/start_java/)
+  * [NodeJS](https://cloud.google.com/datastore/docs/getstarted/start_nodejs/)
+2. Amazon DynamoDB
+  * [Getting Started](http://aws.amazon.com/dynamodb/getting-started/)
