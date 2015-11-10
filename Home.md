@@ -11,3 +11,11 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 ## Repositories
 1. [Using Repositories](Using-Repositories)
 
+## JavaScript Methodologies
+1. [Closures (Intermediate)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
+2. [Inheritance and The Prototype (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)
+3. [Strict Mode (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
+4. [JavaScript Typed Arrays (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays)
+5. [SIMD in JavaScript (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/SIMD_types)
+6. [Memory Management (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
+7. [Concurrency Model (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)
