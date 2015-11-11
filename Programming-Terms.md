@@ -20,4 +20,6 @@ Looking at the long term, **Dependency Injection** allows the entire program to 
 **Polymorphism** can take multiple types of variables, and give the results depending on the given data. 
 
 ### Static and Dynamic Programming Languages
-A **static** programming language requires the developer to compile the source code, and convert it to binary code, which can communicate .
+A **static** programming language requires the developer to compile the source code, and convert it to binary code. Some examples are Java, C#, C++, etc
+
+A **dynamic** programming language does not require compilation. Some examples are PHP, Python, and Javacript.
