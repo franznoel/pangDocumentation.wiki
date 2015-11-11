@@ -11,6 +11,9 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 ## Repositories
 1. [Using Repositories](Using-Repositories)
 
+## General Programming
+1. [Programming Terminologies](https://github.com/fritzdenim/pangDocumentation/wiki/Programming-Terms)
+
 ## JavaScript Methodologies
 1. [Closures (Intermediate)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
 2. [Inheritance and The Prototype (Advance)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)
