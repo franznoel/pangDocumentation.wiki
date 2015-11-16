@@ -10,8 +10,9 @@ Two of the repositories I use are Google Code and Github. Google Code will be de
 * **svn commit -m "Message"** - commits the file to the repository with a given message.
 
 ## Using Git
-* **git init** - initializes a Git repository
-* **git checkout <repository or branch>** - (instead of creating) If a repository is specified, this will checkout the indicated repository from an existing remote Git server. If a branch is specified, this will checkout the branch in the local server.
+* **git init** - initializes a Git repository (if you're creating a repository)
+* **git clone <repository>** - Clones the target repository to your local (if you have an existing repository)
+* **git checkout <branch>** - checkout the branch inside the local server.
 * **git add <file array>** - records the files or folders as addition to the next commit, which will be saved locally.
 * **git add <file array>** - records the files or folders as a removal to the next commit, which will be saved locally.
 * **git commit -m "Message"** - commits the file to the repository with a given message.
