@@ -13,6 +13,7 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 
 ## General Programming
 1. [Programming Terminologies](https://github.com/fritzdenim/pangDocumentation/wiki/Programming-Terms)
+2. [Refactoring by Martin Fowler](https://www.csie.ntu.edu.tw/~r95004/Refactoring_improving_the_design_of_existing_code.pdf)
 
 ## JavaScript Methodologies
 1. [Closures (Intermediate)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
