@@ -10,7 +10,7 @@ If the website is not built with Akamai or other Content Delivery Network, it do
 # Load Balancers
 A load balancer is different from a DNS server. The DNS server only stores a list of IP addresses of load balancers. A load balancer's job is to point to the application servers, but it controls where to place each request. Depending on the system design, load balancers assigns each server the task by Random, Round Robin, Fastest Response, Least Connections, Observed, or Predictive methods. [https://devcentral.f5.com/articles/intro-to-load-balancing-for-developers-ndash-the-algorithms]
 
-## Programming Load Balancers: 
+#### Programming Load Balancers: 
 Programming load balancers require backend development and the use of data structure. Here are some algorithms and an opinionated example of how it works:
 
 Let's say you have the list of servers in a JSON file, XML, or array. We can picture it in a table:
