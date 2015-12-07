@@ -31,16 +31,16 @@ Let's say you have the list of servers in a JSON file, XML, or array. We can pic
 * **Observed** - Observed combines both fastest connection and Least Connection.
 * **Predictive** - The load balancer checks the continuous trend of each request overtime comparing it to the Overall score of the application servers. Then, it decides whether the application servers needs rest for a few moments or send the data right away based on the Overall Score calculated from the observed method.
 
+# Cache Servers
+Some example of Cache Servers are Redis, Memcache, and Membase. Cache servers uses hash tables, a key/value pair of query and results. If the memcache storage is full, it deletes the last requested key/value pair. The most important hardware of a cache server is the RAM, which stores the information for easy access. Solid State Drive or Hard Disk Drives only stores the installed cache software. The code for storing, getting, and updating the data to the caching system will come from the application.
+
 
 # Application Server
-
-
-# Cache Servers
-
+An application server stores the system for your main application. This can vary from a Software as A Service (SaaS), blog, eCommerce, or any website serving high traffic. Most processes, are done in the application server. So, it becomes most important for the servers to be less likely overloaded, which needs a solid system design. The application server should consider the cache servers when coding the application. For example, the application server should be programmed to less likely get the data from the database servers. Instead, the application server should give the data coming from the memcache, continuously checking if the query from the key/value pair inside the memcache is available. 
 
 # Database Servers
+Database servers can include MySQL, Oracle SQL, MS SQL, or PostgreSQL. The database servers should be programmed only to store the data ones insert or update happens, acting as a backup when the data is given is needed if it is not available in caching servers. During the first launch, the database servers may be used frequently. There is also a setting on each database server's configuration which can set the RAM, acting as a smaller cache system. 
 
 
-
-
-
+# Conclusive Design
+The request should less likely hit the application servers and the database servers if the CDN and Cache Servers are configured efficiently. If the database servers gets more request and seems overloaded, increasing the capacity of the cache servers first should always be efficient. Then, it will always be safe to increase the database capacity, just in case cache servers will be down. 
