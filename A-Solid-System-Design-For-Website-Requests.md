@@ -22,6 +22,7 @@ Let's say you have the list of servers in a JSON file, XML, or array. We can pic
     3 		10.0.0.3 	1 							0 				3 		9
     4 		10.0.0.4 	4 							3 				1 		2
 
+Here are the types of load balancer systems and how it is used:
 * **Random** - creating a list of application servers, and program the load balancer to randomly select which application server should the user use.
 * **Round Robin** - Round Robin selects the servers incrementally. When the load balancer goes to the last server in the list, the load balancer restarts its counting.
 ** **Weighted Round Robin** - since some application servers can handle multiple requests (known as Server Request Capacity in our table), we can assign it multiple times, depending on the Server Request Capacity number.
