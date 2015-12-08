@@ -4,7 +4,7 @@ Without the cloud, it is important to understand how each servers communicate. D
 A server can have different roles in the Internet. Content Delivery Network (CDN), Load Balancers, Application Servers, Caching Servers, and Database Servers are used to make the pages load efficiently. Each servers may or may not exist, depending on the complexity of the given problem when serving data to the users.
 
 # Content Delivery Network (CDN)
-Using a CDN is a way of delegating caching. The business can build it, or hire a third company to provide the data.
+Using a CDN is a way of delegating caching. The business can build it, or hire a third party company to provide the data.
 
 If the cached website is not built with Akamai or other Content Delivery Network, businesses creating a CDN makes work as complex as creating an application server because the CDN calculates the time zones and the nearest location before it gives the correct data for the users. Some CDN, in order to serve dynamic caching, serves the static data based on the cookies or sessions inside the browser to store the state.
 
