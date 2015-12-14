@@ -5,6 +5,10 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 ## Grunt
 1. [Compiling Javascript Packages using Grunt](Compiling-JavaScript-Packages-Using-Grunt/)
 
+## Systems Architecture
+1. Google Load Balancing [https://cloud.google.com/compute/docs/load-balancing/]
+2. A Solid System Design for Website Requests [https://github.com/fritzdenim/pangDocumentation/wiki/A-Solid-System-Design-For-Website-Requests]
+
 ## Networking
 1. [Networking Notes](Networking-Notes)
 
