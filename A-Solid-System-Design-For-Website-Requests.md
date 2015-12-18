@@ -11,7 +11,7 @@ If the cached website is not built with Akamai or other Content Delivery Network
 A load balancer is totally different from a DNS server. The DNS server only stores a list of load balancers' IP addresses. A load balancer's job is to point to the application servers, and controls where to place each request, wherein most of the load balancers have been pre-programmed to do the task. All you have to do is set them. Depending on the system design, load balancers assign each server the task using Random, Round Robin, Fastest Response, Least Connections, Observed, or Predictive methodologies. [https://devcentral.f5.com/articles/intro-to-load-balancing-for-developers-ndash-the-algorithms]
 
 # Cache Servers and Application Servers
-Cache servers and Application servers are one and the same in most system designs. On websites with the top most hits, Caching servers and Application servers are separate.
+Cache servers and Application servers are located in one and the same server in most system designs. In websites with the top most hits, Caching servers and Application servers are separate.
 
 ## Cache Servers
 Some example of Cache Applications for your Application server are Redis, Memcache, and Membase. Cache servers uses hash tables, a key/value pair of query and results. If the memcache storage is full, it deletes the least requested key/value pair. 
