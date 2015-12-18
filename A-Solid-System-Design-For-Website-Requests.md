@@ -22,6 +22,8 @@ If the cache and the application are in the same server, which you can also conf
 
 GAE Datastore can also act as the cache server using Memcached. Alternatively, using ndb of Google App Engine Python can allow programmers to use GAE Datastore to easily cache data and become the backend for SQL databases.
 
+On a single dedicated server without distribution and if you definitely are sure that the database will not scale, you may not use caching software similar to Memcache. Instead, you can use predefined programming language functions which stores key/value pair in RAM. However, the database configuration may have already done that to pull data quickly.
+
 ## Application Servers
 The GAE application makes use of the caching software before it queries the database or make a calculation. The application should write in the database, while updating the cache in the RAM asynchronously/synchronously. Cache server admin can selectively flush the entire cache or specific query coming from the key/value pair in the RAM.
 
