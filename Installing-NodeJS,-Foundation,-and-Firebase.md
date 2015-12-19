@@ -5,12 +5,13 @@ Make sure to install NodeJS in your computer. Then, run:
 
     sudo npm install npm -g 
 
-Set the following directory to your ownership:
+Set the following directory to your ownership by running `sudo chown -R owner.name <directory>`:
 - /usr/local/lib/node_modules/
 - /usr/local/bin/
 - /usr/local/share/
 
 Then, follow these steps:
+
 1. Create a directory using the command mkdir `~/npm-global`
 1. Configure npm to set the directory using the following command `npm config set prefix ~/npm-global/`
 1. Create a file named `~/.profile` and add the path `export PATH=~/npm-global/bin:$PATH`
