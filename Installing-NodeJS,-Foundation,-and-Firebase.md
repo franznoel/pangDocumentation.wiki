@@ -37,9 +37,11 @@ Follow these steps:
 1. Run `serve dist` to indicate that you're referring to the Foundation compiled site.
 1. Try to access Firebase in your localhost. For example, `localhost:3000`.
 
-## Install Marionette
+## Deployment
 
-Coming soon.
+1. Run `firebase deploy`
+2. Run `firebase open` to open your site automatically.
+
 
 
 
