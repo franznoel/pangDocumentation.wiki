@@ -23,7 +23,7 @@ Follow these steps:
 
 1. Install Foundation command line in npm using `npm install -g foundation-cli`
 1. Go to `~/Github` directory and run `foundation new`. Then, choose "A site" as the installation
-1. Enter your site name (You may choose Site next), and choose ZURB Template
+1. Enter your site name and choose ZURB Template
 1. Change directory `~/Github/your-web-app`
 
 ## Install Firebase
