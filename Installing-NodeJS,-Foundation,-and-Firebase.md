@@ -1,4 +1,4 @@
-This is a tutorial how to install NodeJS, Foundation, Firebase and Marionettejs.
+This is a tutorial how to install NodeJS, Foundation, and Firebase.
 
 ## Install NodeJS
 Make sure to install NodeJS in your computer. Then, run: 
@@ -43,6 +43,3 @@ Follow these steps:
 1. Run `firebase deploy`
 2. Run `firebase open` to open your site automatically.
 
-
-## Install Marionettejs
-Coming soon.
