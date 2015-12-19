@@ -12,7 +12,7 @@ Set the following directory to your ownership by running `sudo chown -R owner.na
 
 Then, follow these steps:
 
-1. Create a directory using the command mkdir `~/npm-global`
+1. Create a directory using the command `mkdir ~/npm-global`
 1. Configure npm to set the directory using the following command `npm config set prefix ~/npm-global/`
 1. Create a file named `~/.profile` and add the path `export PATH=~/npm-global/bin:$PATH`
 1. Type `reset` in the terminal
@@ -22,16 +22,17 @@ Then, follow these steps:
 Follow these steps:
 
 1. Install Foundation command line in npm using `npm install -g foundation-cli`
-1. Go to `~/Github` directory and run `foundation new`. Then, choose "A site" as the installation
+1. Go to `~/Github` directory (or the directory for your projects) and run `foundation new`. 
+1. Choose "A site" as the installation
 1. Enter your site name and choose ZURB Template
-1. Change directory `~/Github/your-web-app`
+1. Change directory `~/Github/your-web-site`
 
 ## Install Firebase
 
 Follow these steps:
 
 1. Install firebase command line using `npm install -g firebase-tools`
-1. Run `firebase init` and enter `your-web-app` name.
+1. Run `firebase init` and enter `your-web-site` name.
 1. Run `npm start`, and it will populate the `dist` folder with your site.
 1. Choose `dist` as your main directory for Firebase.
 1. Install a local server using `npm install -g serve`.
