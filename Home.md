@@ -8,7 +8,6 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 ## Installation
 2. [Installing NodeJS, Foundation, and Firebase](https://github.com/fritzdenim/pangDocumentation/wiki/Installing-NodeJS,-Foundation,-and-Firebase)
 
-## Installation
 ## Systems Architecture
 1. [Google Load Balancing](https://cloud.google.com/compute/docs/load-balancing/)
 2. [A Solid System Design for Website Requests](https://github.com/fritzdenim/pangDocumentation/wiki/A-Solid-System-Design-For-Website-Requests)
