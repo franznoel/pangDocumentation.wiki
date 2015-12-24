@@ -5,7 +5,7 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 ## Grunt
 1. [Compiling Javascript Packages using Grunt](Compiling-JavaScript-Packages-Using-Grunt/)
 
-## Installation
+## Server Installation
 2. [Installing NodeJS, Foundation, and Firebase](https://github.com/fritzdenim/pangDocumentation/wiki/Installing-NodeJS,-Foundation,-and-Firebase)
 
 ## Systems Architecture
