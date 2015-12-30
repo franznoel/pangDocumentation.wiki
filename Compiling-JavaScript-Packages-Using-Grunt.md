@@ -40,3 +40,7 @@ This documentation explains how to compile JavaScript codes using `npm` and `gru
     ```
 
 3. Run `grunt` command to minify (or `uglify`) the source file, based on the configuration.
+
+## What's Next
+1. Keep on configuring Gruntfile.js
+2. Keep on running `grunt` until you get the right results.
