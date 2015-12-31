@@ -13,8 +13,7 @@ This documentation explains how to compile JavaScript codes using `npm` and `gru
 2. Run `npm install grunt-contrib-jshint grunt-contrib-nodeunit grunt-contrib-uglify --save-dev` to install Grunt plugins in package.json
 
 ## Create Gruntfile.js
-1. Run `touch Gruntfile.js` 
-2. Run `vi Gruntfile.js`. Then, copy and paste the following codes:
+1. Run `vi Gruntfile.js`. Then, copy and paste the following codes:
     ```
     module.exports = function(grunt) {
       // Project configuration.
@@ -39,6 +38,7 @@ This documentation explains how to compile JavaScript codes using `npm` and `gru
     };
     ```
 
+2. Make sure to save in `vi` interfacing by typing `:wq!`
 3. Run `grunt` command to minify (or `uglify`) the source file, based on the configuration.
 
 ## What's Next
