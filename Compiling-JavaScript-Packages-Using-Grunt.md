@@ -38,7 +38,7 @@ This documentation explains how to compile JavaScript codes using `npm` and `gru
     };
     ```
 
-2. Make sure to save in `vi` interfacing by typing `:wq!`
+2. Make sure to save in `vi` interface by typing `:wq!`
 3. Run `grunt` command to minify (or `uglify`) the source file, based on the configuration.
 
 ## What's Next
