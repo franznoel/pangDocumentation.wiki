@@ -2,6 +2,9 @@
 
 PangDocumentation is a Wiki and list of program and library documentation referenced when creating a project. From Intermediate topics to Advance.
 
+## Bash Configuration
+1. [Configuring Sublime Text 2 Using Command Line](https://github.com/fritzdenim/pangDocumentation/wiki/Configuring-Sublime-Text-2-Using-Command-Line)
+
 ## Grunt
 1. [Compiling Javascript Packages using Grunt](Compiling-JavaScript-Packages-Using-Grunt/)
 
