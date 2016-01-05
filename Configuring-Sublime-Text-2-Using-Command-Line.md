@@ -6,3 +6,5 @@ Here's how to install Sublime Text 2 in Mac.
 4. Run `vi .bash_profile`
 5. Copy and paste `export PATH=~/bin:$PATH`
 6. Open and close the terminal from the dock.
+
+Now you can run `subl file.ext` in the Terminal.
