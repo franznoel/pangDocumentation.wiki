@@ -4,9 +4,11 @@
 A normal Class is already **encapsulated** because it contains the attributes and methods required for that type of Object. So, encapsulation can mean _to create a class, and set its attributes and methods_. By **Encapsulation**, the source is protected from any corruption. It allows a developer not to touch the encapsulated Class, unless there is a requirement to add methods and attributes to the object.
 
 ### Dependency Injection
-One example of **Dependency Injection** is the relation between Author and Question classes. The Question class can not exist without an Author attribute. So, instead of creating a variable which stores the Author Class, programming the _attributes_ and _methods_ of the Author without calling the Author Class can make a class more stable because the Author Class is responsible of its own self, eventhough Question is dependent on the Author. 
+One example of **Dependency Injection** is the relation between Author and Question classes in a Wiki class. The Question class can not exist without an Author attribute. So, instead of creating a variable which stores the Author Class, programming the _attributes_ and _methods_ of the Author without calling the Author Class can make a class more stable because the Author Class is responsible of its own self, even though Question is dependent on the Author. 
 
-Looking at the long term, **Dependency Injection** allows the entire program to become more stable because removing one class can less likely affect the entire program. 
+Because the Author class do not need to be an Author per se, You can inject Accountant, Programmer, or a Person class to create the Wiki.
+
+Looking at the long term, **Dependency Injection** allows the entire program to become more stable because removing one class can less likely affect the entire program.
 
 
 ## General Programming Terms
