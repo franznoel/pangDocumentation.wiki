@@ -15,7 +15,7 @@ Looking at the long term, **Dependency Injection** allows the entire program to 
 **Polymorphism** can refer to anything that can result to any type of Object or code. Here are some examples:
 * A function which can given a result of either JSON or XML output.
 * A function which accepts strings or integers. The process can be addition of numbers if integer, or concatenation of the given strings.
-* An abstract Animal class named "talk", can exist in all Animal types such as Dog and Cat Classes, which outputs "meow!" or "bark!"
+* An abstract Animal class method named "talk", can exist in all Animal types such as Dog and Cat Classes, which outputs "meow!" or "bark!"
 
 **Polymorphism** can take multiple types of variables, and give the results depending on the given data. 
 
