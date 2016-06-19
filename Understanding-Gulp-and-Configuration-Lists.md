@@ -8,10 +8,8 @@ To initialize the gulp plugins, do the following command:
 
 Here's a list of what it does:
 
-* gulp - required to run gulp.task()
-* gulp-sass - compiles sass files.
-* gulp-autoprefixer - logs output errors.
-
+||Name||Required||Description||
+|gulp|Yes|Required to run gulp|
 
 #Basic Usage
 
@@ -28,6 +26,7 @@ Gulp **namespaces** can be used in the terminal to execute a command. In this ca
         console.log('Do something with stylesheets.');
     });
 
+
 #Configuring Namespaces
 
 Configuring namespaces will allow developers to create execution, depending where these gulp namespaces has been called. Here's a demo of how `default` will execute multiple tasks, according to the namespace given:
@@ -43,5 +42,9 @@ Configuring namespaces will allow developers to create execution, depending wher
             .pipe(gulp.dest('./css'))
     });
 
+###Watching files:
 
+    gulp.task('default',function() {
+        gulp.watch(''sass/**/*.scss',['styles']);
+    });
 
