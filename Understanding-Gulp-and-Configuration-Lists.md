@@ -8,8 +8,10 @@ To initialize the gulp plugins, do the following command:
 
 Here's a list of what it does:
 
-||Name||Required||Description||
-|gulp|Yes|Required to run gulp|
+* gulp - required to run gulp.task()
+* gulp-sass - compiles sass files.
+* gulp-autoprefixer - logs output errors.
+
 
 #Basic Usage
 
