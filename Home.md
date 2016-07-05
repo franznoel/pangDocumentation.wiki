@@ -57,3 +57,14 @@ PangDocumentation is a Wiki and list of program and library documentation refere
   * [NodeJS](https://cloud.google.com/datastore/docs/getstarted/start_nodejs/)
 2. Amazon DynamoDB
   * [Getting Started](http://aws.amazon.com/dynamodb/getting-started/)
+
+## Asynchronous Requests
+1. [Using Synchronous and Asynchronous Requests](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Synchronous_and_Asynchronous_Requests)
+2. [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
+3. [Using Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+
+## Caching
+1. [Using the Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)
+  * [Cache Requests](https://developer.mozilla.org/en-US/docs/Web/API/Cache)
+
+## Caching
