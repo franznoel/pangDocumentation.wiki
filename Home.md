@@ -66,5 +66,3 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 ## Caching
 1. [Using the Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)
   * [Cache Requests](https://developer.mozilla.org/en-US/docs/Web/API/Cache)
-
-## Caching
