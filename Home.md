@@ -66,3 +66,9 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 ## Caching
 1. [Using the Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)
   * [Cache Requests](https://developer.mozilla.org/en-US/docs/Web/API/Cache)
+
+## Server Management
+1. [ZFS File System](https://www.freebsd.org/cgi/man.cgi?zfs(8))
+
+## Terminal Editors
+1. [Vim Cheat Sheet](http://vim.rtorr.com/)
