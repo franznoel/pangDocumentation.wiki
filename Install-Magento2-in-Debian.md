@@ -33,11 +33,11 @@ Change always_populate_raw_post_data = -1
 ### Create OAuth2 in Github
 
 - get the client_id
-- Set the callback URL to https://commerce.asteriainteractive.com/oauth/token/request
+- Set the callback URL to https://<url>/oauth/token/request
 
 
 ### Git Clone Magento2 
-    git clone https://github.com/magento/magento2.git commerce.asteriainteractive.com
+    git clone https://github.com/magento/magento2.git <url>
 
 
 ### Set permissions
