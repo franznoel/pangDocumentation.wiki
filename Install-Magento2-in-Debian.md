@@ -36,7 +36,7 @@
 
 
 ### Set permissions
-    chmod 777 -R {app,vendor,var,generated}
+    chmod 777 -R {app,vendor,var,generated,pub}
 
 ### Generate Token in Github **given from the URL** after running 
     composer install
