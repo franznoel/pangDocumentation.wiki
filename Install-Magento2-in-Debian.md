@@ -12,6 +12,11 @@
     vim /etc/apache2/sites-available/000-default.conf
     vim /etc/apache2/sites-available/ssl-default.conf
 
+### Set php.ini to
+    vim /etc/php5/apache2/php.ini
+
+Change always_populate_raw_post_data = -1
+
 ### Install composer
 
     cd /usr/src
