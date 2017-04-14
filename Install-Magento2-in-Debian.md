@@ -27,17 +27,17 @@ Change always_populate_raw_post_data = -1
 ### Create Secure Keys in Magento Connect
 
 - Get public and private key
-- Username: public key
-- Password: private key
+- Username: `public key`
+- Password: `private key`
 
 ### Create OAuth2 in Github
 
 - get the client_id
-- Set the callback URL to https://<url>/oauth/token/request
+- Set the callback URL to `https://<url>/oauth/token/request`
 
 
 ### Git Clone Magento2 
-    git clone https://github.com/magento/magento2.git <url>
+    git clone https://github.com/magento/magento2.git `<url>`
 
 
 ### Set permissions
