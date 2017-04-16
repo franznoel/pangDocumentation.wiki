@@ -111,10 +111,3 @@ Note: If you have problems on version loads:
 ### Force install Magento theme
 
     magento -f setup:static-content:deploy
-
-### Install Blank and Custom Admin UI
-
-    cd app/design/frontend/Magento/blank
-    composer install
-    cd ../luma
-    composer install
