@@ -93,3 +93,9 @@ Get the URL to generate the token (optional, if you need to get it.)
 
 - Do Readiness check, and make sure that everything passes
 - Get the IP Address, username, password, and database_name
+
+Note: If you have problems on version loads:
+
+    USE <database_name>
+    insert core_config_data (config_id, scope, scope_id, path, value) values (null, 'default', 0, 'dev/static/sign', 0);
+
