@@ -99,3 +99,22 @@ Note: If you have problems on version loads:
     USE <database_name>
     insert core_config_data (config_id, scope, scope_id, path, value) values (null, 'default', 0, 'dev/static/sign', 0);
 
+### Install Nodejs
+
+    curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
+    sudo apt-get install -y nodejs
+    sudo apt-get install -y build-essential
+
+    cp package.json.sample package.json
+    npm install
+
+### Force install Magento theme
+
+    magento -f setup:static-content:deploy
+
+### Install Blank and Custom Admin UI
+
+    cd app/design/frontend/Magento/blank
+    composer install
+    cd ../luma
+    composer install
