@@ -50,3 +50,4 @@ Certificates are files. Create `key`, `csr` and `crt` files.
 Restart Apache server
 * `sudo service apache2 restart`
 
+**Note:** If your server still says "Your connection is not private," it means that you do not have a Certificate Authority (CA). You can set up your own CA or forget everything here, and buy certificates from a CA.
