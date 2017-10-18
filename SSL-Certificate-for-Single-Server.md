@@ -1,4 +1,4 @@
-Decide first if you want to create your own Certificate Authority (CA). A CA verifies the and gives the certificates you can install in Apache.
+Decide first if you want to create your own Certificate Authority (CA). A CA verifies and gives the certificates you can install in Apache.
 
 ## Create SSL Certificate
 
