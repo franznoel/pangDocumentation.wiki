@@ -1,4 +1,4 @@
-Decide first if you want to create your own Certificate Authority (CA). A CA verifies and gives the certificates you can install in Apache.
+Decide first if you want to create your own Certificate Authority (CA). A CA verifies and gives the certificates you can install in Apache. If you do, proceed to create the certificates and keys.
 
 ## Create SSL Certificate
 
@@ -53,3 +53,6 @@ Restart Apache server
 * `sudo service apache2 restart`
 
 **Note:** If your server still says "Your connection is not private," it means that you do not have a Certificate Authority (CA). You can set up your own CA or forget everything here, and buy certificates from a CA.
+
+Here's more information about creating a Certificate Authority: 
+https://help.ubuntu.com/lts/serverguide/certificates-and-security.html#certificate-authority
