@@ -54,5 +54,5 @@ Restart Apache server
 
 **Note:** If your server still says "Your connection is not private," it means that you do not have a Certificate Authority (CA). You can set up your own CA or forget everything here, and buy certificates from a CA.
 
-Here's more information about creating a Certificate Authority: 
-https://help.ubuntu.com/lts/serverguide/certificates-and-security.html#certificate-authority
+Here's more information about serving Certificate Authority: 
+https://jamielinux.com/docs/openssl-certificate-authority/create-the-root-pair.html
