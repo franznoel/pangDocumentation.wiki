@@ -8,3 +8,4 @@ Simple commands to remember in flutter
 
 ## Other Flutter Docs
 1. [Flutter Icons](https://material.io/icons/) (Replace spaces with underscores)
+2. [Flutter with Firebase](https://codelabs.developers.google.com/codelabs/flutter-firebase/)
