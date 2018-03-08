@@ -1,4 +1,4 @@
-# Flutter Commands
+# Flutter Tools
 
 Simple commands to remember in flutter
 * `open -a Simulator` - open iOS emulator on a Mac.
@@ -6,4 +6,5 @@ Simple commands to remember in flutter
 * `flutter run -t lib/main.dart - run flutter mainly on the specific file.
 * `flutter devices` Display all devices currently running. Note of the device_id displayed.
 
-
+## Other Flutter Docs
+1. [Flutter Icons](https://material.io/icons/) (Replace spaces with underscores)
