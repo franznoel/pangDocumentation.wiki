@@ -11,3 +11,4 @@ Simple commands to remember in flutter
 2. [Flutter with Firebase](https://codelabs.developers.google.com/codelabs/flutter-firebase/)
 3. [Flutter Colors](https://docs.flutter.io/flutter/material/Colors-class.html)
 4. [Flutter Widgets](https://flutter.io/widgets/)
+5. [Flutter Assets](https://flutter.io/assets-and-images/) (using pubspec.yaml)
