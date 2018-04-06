@@ -2,7 +2,7 @@
 
 ## Simple Commands
 Simple commands to remember in flutter
-* `open -a Simulator` - open iOS emulator on a Mac.
+* `open -a Simulator` - open iOS simulator on a Mac.
 * `flutter devices` Display all devices currently running. Note of the device_id displayed.
 * `flutter run -d <device_id>` - run flutter on the identified device.
 * `flutter run -t lib/main.dart` - run flutter mainly on the specific file.
