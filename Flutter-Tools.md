@@ -9,9 +9,9 @@ Simple commands to remember in flutter
 
 ## Fixing Android Issues
 If you have issues with running the Android app, follow these steps: 
-* `flutter doctor --android-licenses` - Make sure that you agree to the license (If you see a black screen)
+* `flutter doctor --android-licenses` - Make sure that you agree to the license (If you see a black screen when opening Android emulator)
 * Make sure that you have installed "Android Emulator" in Android Studios
-* Make sure that the Android emulator is open.
+* Make sure that the Android emulator is open before you can see it in the devices.
 
 With all those satisfied in Android, you can run the codes indicated above.
 
