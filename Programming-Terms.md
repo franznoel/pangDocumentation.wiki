@@ -4,11 +4,9 @@
 A normal Class is already **encapsulated** because it contains the attributes and methods required for that type of Object. So, encapsulation can mean _to create a class, and set its attributes and methods_. By **Encapsulation**, the source is protected from any corruption. It allows a developer not to touch the encapsulated Class, unless there is a requirement to add methods and attributes to the object.
 
 ### Dependency Injection
-Dependency Injection refers to a class instantiated from the configuration class which calls it and is passed as a parameter to another class. 
+Dependency Injection refers to a class instantiated from the configuration class and is passed as a parameter to another class. 
 
-One example of **Dependency Injection** is the relation between Author and Book class. The Book class can not exist without an Author attribute. So, instead of creating a variable which stores the Author class, we instantiate the Author class outside of the book and pass it down as a variable. The only thing needed is a write method. Programming the _attributes_ and _methods_ of the Author without calling the Author Class inside the Book can make a class more stable because the Author Class is responsible of its own self, even though Question is dependent on the Author. 
-
-Because the Author class do not need to be an Author per se, You can inject Accountant, Programmer, or a Person class to create the Wiki.
+One example of **Dependency Injection** is the relation between Author and Book class. The Book class can not exist without an Author attribute. So, instead of creating a variable that instantiates the Author class inside the Book class, we instantiate the Author class outside of the book and pass it down as a variable. It may not need to be an author that writes the Book. The Author can come in different forms where they have the method to write. 
 
 Looking at the long term, **Dependency Injection** allows the entire program to become more stable because removing one class can less likely affect the entire program.
 
