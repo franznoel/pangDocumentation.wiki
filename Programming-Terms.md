@@ -14,14 +14,15 @@ Looking at the long term, **Dependency Injection** allows the entire program to 
 ## General Programming Terms
 
 ### Polymorphism
-**Polymorphism** can refer to anything that can result to any type of Object or code. Here are some examples:
-* A function which can given a result of either JSON or XML output.
-* A function which accepts strings or integers. The process can be addition of numbers if integer, or concatenation of the given strings.
+**Polymorphism** can refer to anything that can return any type of Object or code. Here are some examples:
+* A function that can give a result of either JSON or XML output.
+* A function that accepts strings or integers making the parameters it accepts polymorphic.
+* A function that can return a string or a number.
 * An abstract Animal class method named "talk", can exist in all Animal types such as Dog and Cat Classes, which outputs "meow!" or "bark!"
 
-**Polymorphism** can take multiple types of variables, and give the results depending on the given data. 
+**Polymorphism** can take multiple types of variables, and give the results in different ways depending on the given data. 
 
 ### Static and Dynamic Programming Languages
-A **static** programming language requires the developer to compile the source code, and convert it to binary code. Some examples are Java, C#, C++, etc
+A **static** programming language requires the developer to compile the source code, and convert it to binary code. Most of them are written using Assembly programming language. Some examples are Java, C#, C++, etc.
 
-A **dynamic** programming language does not require compilation. Some examples are PHP, Python, and Javacript.
+A **dynamic** programming language is compiled by static programming languages and is a high-level programming language. Some examples are PHP, Python, and Javascript. These languages are dynamic because the static code has already compiled them on the fly.
