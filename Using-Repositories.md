@@ -20,3 +20,8 @@ Two of the repositories I use are Google Code and Github. Google Code will be de
 * **git branch -d _branchname_** - deletes the branch name.
 * **git merge _branchname_** - merges the branch to the current branch.
 * **git rebase HEAD~2** - from the current branch, it will merge all commits depending on the number specified in HEAD~n.
+* **git commit --amend --no-edit** - Include the staged files into the previous commit
+* **git stash --include-track** - stash all files including new files.w
+* **git rebase <branch>** - Change the base of the current branch
+* **git rebase -i HEAD~<number>** - Interactive change for rewording a comment, adding more files into a commit, dropping a commit.
+* **git fetch origin <remote_branch>:<target_local_branch>** - Remote branch
