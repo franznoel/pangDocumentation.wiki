@@ -78,3 +78,12 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 
 ## Flutter
 1. [Flutter Commands](https://github.com/fritzdenim/pangDocumentation/wiki/Flutter-Commands)
+
+## Docker
+
+Short docker commands
+
+```bash
+# Delete all Docker
+> docker system prune && docker container prune && docker volume prune && docker image prune && docker network prune
+```
