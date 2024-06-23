@@ -74,7 +74,7 @@ PangDocumentation is a Wiki and list of program and library documentation refere
 1. [Vim Cheat Sheet](http://vim.rtorr.com/)
 
 ## iOS Programming
-1. [Seven Commandmentso of Auto Layout](https://github.com/fritzdenim/pangDocumentation/wiki/Seven-Commandments-of-Auto-Layout)
+1. [Seven Commandmentso of Auto Layout](https://github.com/franznoel/pangDocumentation/wiki/Seven-Commandments-of-iPhone-Auto-Layout)
 
 ## Flutter
 1. [Flutter Commands](https://github.com/fritzdenim/pangDocumentation/wiki/Flutter-Commands)
